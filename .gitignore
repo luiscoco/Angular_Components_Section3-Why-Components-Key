@@ -1,0 +1,9 @@
+# Build artifacts and deps
+dist/
+node_modules/
+
+# Angular cache
+.angular/
+
+# IDE/editor
+.vscode/
